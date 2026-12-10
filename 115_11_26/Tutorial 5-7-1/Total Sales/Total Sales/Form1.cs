@@ -74,5 +74,10 @@ namespace Total_Sales
             // 關閉表單
             this.Close();
         }
+
+        private void openFileDialog1_FileOk(object sender, CancelEventArgs e)
+        {
+
+        }
     }
 }

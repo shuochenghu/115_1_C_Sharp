@@ -33,6 +33,7 @@
             this.calculateButton = new System.Windows.Forms.Button();
             this.exitButton = new System.Windows.Forms.Button();
             this.openFile = new System.Windows.Forms.OpenFileDialog();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
             this.SuspendLayout();
             // 
             // outputDescriptionLabel
@@ -77,6 +78,11 @@
             // 
             this.openFile.FileName = "openFileDialog1";
             // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            this.openFileDialog1.FileOk += new System.ComponentModel.CancelEventHandler(this.openFileDialog1_FileOk);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(21F, 45F);
@@ -101,6 +107,7 @@
         private System.Windows.Forms.Button calculateButton;
         private System.Windows.Forms.Button exitButton;
         private System.Windows.Forms.OpenFileDialog openFile;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
     }
 }
 
