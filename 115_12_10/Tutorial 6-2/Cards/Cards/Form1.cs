@@ -19,7 +19,7 @@ namespace Cards
 
         private void showCardButton_Click(object sender, EventArgs e)
         {
-            if ( cardListBox.SelectedIndex != -1)
+            if ( cardListBox.SelectedIndex != -1)  // 檢查 ListBox 中是否已選取項目   
             {
                 ShowCard(cardListBox.SelectedItem.ToString());
             }
@@ -74,7 +74,7 @@ namespace Cards
 
         private void exitButton_Click(object sender, EventArgs e)
         {
-            // Close the form.
+            // 關閉表單。
             this.Close();
         }
     }
